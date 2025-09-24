@@ -1,0 +1,21 @@
+movieId,released,title,actors,director,genres,imdbRating
+1,1995-11-22,Toy Story,Jim Varney|Tim Allen|Tom Hanks|Don Rickles,John Lasseter,Adventure|Animation|Children|Comedy|Fantasy,8.3
+2,1995-12-15,Jumanji,Robin Williams|Bradley Pierce|Kirsten Dunst|Jonathan Hyde,Joe Johnston,Adventure|Children|Fantasy,6.9
+3,1995-12-22,Grumpier Old Men,Walter Matthau|Ann-Margret|Jack Lemmon|Sophia Loren,Howard Deutch,Comedy|Romance,6.6
+4,1995-12-22,Waiting to Exhale,Whitney Houston|Lela Rochon|Angela Bassett|Loretta Devine|Forest Whitaker,Forest Whitaker,Romance|Drama|Comedy,5.6
+5,1995-12-08,Father of the Bride Part II,Steve Martin|Kimberly Williams-Paisley|Diane Keaton|Martin Short,Charles Shyer,Comedy,5.9
+6,1995-12-15,Heat,Al Pacino|Robert De Niro|Val Kilmer|Jon Voight,Michael Mann,Action|Crime|Thriller,8.2
+7,1995-12-22,Sabrina,Harrison Ford|Julia Ormond|Greg Kinnear,Sydney Pollack,Comedy|Romance,6.3
+8,1995-12-15,Tom and Huck,Jonathan Taylor Thomas|Brad Renfro|Rachael Leigh Cook,Peter Hewitt,Adventure|Children,5.5
+9,1995-12-22,Sudden Death,Jean-Claude Van Damme|Powers Boothe,Peter Hyams,Action|Thriller,5.7
+10,1995-11-17,GoldenEye,Pierce Brosnan|Sean Bean|Izabella Scorupco|Famke Janssen,Martin Campbell,Action|Adventure|Thriller,7.2
+11,1995-11-24,Casino,Robert De Niro|Sharon Stone|Joe Pesci|James Woods,Martin Scorsese,Crime|Drama,8.2
+12,1995-12-15,Sense and Sensibility,Emma Thompson|Kate Winslet|Hugh Grant|Alan Rickman,Ang Lee,Drama|Romance,7.6
+13,1995-11-17,It Takes Two,Mary-Kate Olsen|Ashley Olsen|Kirstie Alley|Steve Guttenberg,Andy Tennant,Comedy|Family|Romance,5.9
+14,1995-12-15,Balto,Kevin Bacon|Bob Hoskins|Bridget Fonda|Jim Cummings,Simon Wells,Adventure|Animation|Children|Drama,7.1
+15,1995-12-25,Nixon,Anthony Hopkins|Joan Allen|Powers Boothe|Ed Harris,Oliver Stone,Drama|Biography,7.1
+16,1995-12-15,Cutthroat Island,Geena Davis|Matthew Modine|Frank Langella,Renny Harlin,Action|Adventure,5.7
+17,1995-12-22,Othello,Laurence Fishburne|Irène Jacob|Kenneth Branagh,Oliver Parker,Drama,6.9
+18,1995-12-22,Twelve Monkeys,Bruce Willis|Brad Pitt|Madeleine Stowe|Christopher Plummer,Terry Gilliam,Sci-Fi|Mystery|Thriller,8.0
+19,1995-12-20,Dracula: Dead and Loving It,Leslie Nielsen|Mel Brooks|Peter MacNicol|Steven Weber,Mel Brooks,Comedy|Horror,5.9
+20,1995-11-10,Money Train,Wesley Snipes|Woody Harrelson|Jennifer Lopez|Robert Blake,Joseph Ruben,Action|Comedy|Crime,5.7
